@@ -1,0 +1,59 @@
+{
+ "face_map": {
+  "Symmetry": {
+   "score": 7.5,
+   "line": "Eyes, brows and mouth line up well; the head sits straight to camera."
+  },
+  "Eye area": {
+   "score": 6.5,
+   "line": "Calm, open, direct gaze, but the lens tint and glare soften it."
+  },
+  "Bone structure": {
+   "score": 6.5,
+   "line": "Soft jaw and broad forehead; flat front light hides the shape."
+  },
+  "Skin": {
+   "score": 6,
+   "line": "Looks even and clean, but the upscale smooths away real texture."
+  }
+ },
+ "breakdown": {
+  "Symmetry": 7.5,
+  "Proportions": 7,
+  "Bone structure": 6.5,
+  "Eye area": 6.5,
+  "Skin": 6,
+  "Grooming": 6
+ },
+ "strengths": [
+  "Friendly, relaxed, trustworthy expression",
+  "Well-matched, clean-lined glasses frames",
+  "Face is straight on and balanced"
+ ],
+ "weaknesses": [
+  "Flat light removes depth and jaw definition",
+  "Patchy grey stubble around mouth and chin",
+  "Busy striped shirt competes with the face"
+ ],
+ "notes": {
+  "best_feature": "Your eyes and brows are the strongest area. They look open and steady, and the dark frames sit well on your face, so you come across as approachable and competent.",
+  "quick_win": "Shave cleanly or trim the stubble to an even length, so the grey patch around the mouth stops looking uneven. Then swap the striped shirt for a plain, solid-colour one.",
+  "photo_limits": "This is an enlarged low-resolution crop with flat frontal light, tinted lenses, a glare spot on one lens and no view of your profile, so skin texture and jaw shape are only partly visible."
+ },
+ "fix_list": [
+  "Use soft side light from a window, not flat front light",
+  "Trim or shave stubble to one even length",
+  "Wear a plain solid shirt instead of stripes",
+  "Use anti-glare lenses or tilt frames slightly down",
+  "Shoot higher resolution, camera at eye level, slight chin forward"
+ ],
+ "overall": {
+  "score": 6.6,
+  "verdict": "Approachable, but flatly lit"
+ },
+ "made": {
+  "model": "Claude Sonnet 5.5 (a fresh Claude Code helper, not claude.ai)",
+  "date": "2026-12-21",
+  "photo": "example/photo.png, a 3x enlargement of a 250 x 290 px crop"
+ }
+}
