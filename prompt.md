@@ -1,19 +1,41 @@
-This is a selfie of me. I want an honest, specific and kind audit of how I look in THIS photo.
+This is a selfie of me. I want an honest, specific and kind audit of how I look in THIS photo, shown as an animated face-scan report.
 Work like three people in one: a portrait photographer, a grooming stylist and a skin-care consultant.
 
-Rules:
-- Judge only what you can see in this photo. Say what the photo hides (hat, glasses, angle, light, low resolution).
+RULES
+- Judge only what you can see in this photo. Say what the photo hides (glasses, hat, angle, light, low resolution).
 - Do not guess my age, health, origin or anything medical. No surgery, no injections, no medication.
 - Separate what I can change this week (grooming, light, angle, expression, skin care) from what is simply my face.
 - Scores are your opinion of this one photo, 1 to 10 with one decimal. Do not flatter me and do not insult me.
 
-Give me exactly these 7 parts:
+STEP 1 - THE AUDIT (work it out first, do not print it as a long text)
 1. Face map: four scores with one short line each: Symmetry, Eye area, Bone structure, Skin.
-2. The breakdown: six scores: Symmetry, Proportions, Bone structure, Eye area, Skin, Grooming.
+2. Six scores: Symmetry, Proportions, Bone structure, Eye area, Skin, Grooming.
 3. Strengths: the 3 best things, each under 8 words.
 4. Weaknesses: the 3 weakest things, each under 8 words.
 5. Honest notes: Best feature (2 sentences), Quick win (2 sentences), Photo limits (1 sentence).
-6. The fix list: 5 actions, biggest effect first, each under 10 words, all doable without a doctor.
-7. Overall score: one number out of 10 for this photo, and a verdict of 4 words or fewer.
+6. Fix list: 5 actions, biggest effect first, each under 10 words, all doable without a doctor.
+7. Overall score out of 10 for this photo, and a verdict of 4 words or fewer.
+8. Landmarks: look closely at the photo and estimate where these points are, as percent of the image width (x) and height (y): both pupils, inner and outer end of each eyebrow, nose bridge, nose tip, both nostril edges, both mouth corners, middle of the upper lip, middle of the lower lip, chin, both jaw corners, both cheekbones, both temples, top of the forehead at the hairline, and 16 points around the outline of the face from hairline down to chin and back up. Also the width / height ratio of the photo.
 
-Then show all of it as a clean one-page visual report (an artifact): one card per part, a radar chart for part 2 and a ring for the overall score.
+STEP 2 - THE APP (one artifact, one self-contained HTML file, no libraries, no external files)
+Build it like the face scanner of a product from 20 years in the future: calm, precise, premium. Light theme: warm white page, near-black text, one strong accent colour, green for strengths, amber for weaknesses. Made for a phone screen first (390 px wide), also fine on a desktop.
+
+A. Scanner (the hero, at the top, about one screen high)
+- A tall rounded panel with the aspect ratio of my photo. You cannot put my photo into the artifact yourself, so the panel has a clear "Add your selfie" button: I pick the same photo, it is read in the browser only and fills the panel. Until then the panel shows the face drawn from the landmarks alone on a soft gradient.
+- Draw over the panel, in SVG, placed with the landmarks from step 1: a face mesh (thin lines connecting the points into triangles, small glowing dots on the points), the outline of the face, brows, eyes, nose and lips as fine contours, and a vertical symmetry axis through the nose bridge and chin.
+- Animate it as a sequence of about 7 seconds that then holds: corner brackets lock on, a bright scan line sweeps down twice, the dots appear from top to bottom, the mesh lines draw themselves, the contours trace, the symmetry axis drops, then four chips land one by one, one in each corner of the panel so they never cover the eyes, nose or mouth, each with a thin leader line to its place on the face: Symmetry (axis), Eye area (an eye), Bone structure (jaw), Skin (cheek), and its score counting up.
+- A status line under the panel types the stage: "Locking on", "Mapping 40 points", "Reading symmetry", "Scoring", then "Done".
+- Chips and all text have a solid background and at least 7:1 contrast. No text over the bare photo. Body text at least 16 px.
+
+B. Report (cards that animate in when they scroll into view)
+- Overall score first: a big ring that fills while the number counts up, the verdict under it.
+- Six scores: a radar chart that grows from the centre (all six labels fully visible, nothing cut off), plus six thin bars with the numbers.
+- Strengths (green) and Weaknesses (amber): rows tick in one by one.
+- Honest notes: three short blocks.
+- Fix list: five numbered rows that light up one by one.
+- A "Scan again" button that replays everything. Buttons show a pointer cursor.
+- Footer line: "An opinion about one photo, not a measurement."
+
+Details that make it feel expensive: soft depth (layered shadows, a faint grid behind the scanner), smooth easing, numbers in a mono font, small uppercase labels, nothing jumps or shifts when things appear (reserve the space). Respect "reduce motion". Use the hyphen, never long dashes.
+
+After the artifact, write me three lines only: my overall score, my best feature, and the first thing to fix.
