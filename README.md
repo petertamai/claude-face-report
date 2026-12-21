@@ -40,7 +40,7 @@ Then show all of it as a clean one-page visual report (an artifact): one card pe
 - [example/report.json](example/report.json): the answer Claude gave for the photo in [example/photo.png](example/photo.png), word for word.
 - [example/report.html](example/report.html): that answer laid out as a page. The layout is ours; every score and sentence is Claude's.
 - It was made on 21 December 2026 by Claude Sonnet 5.5 running as a helper inside Claude Code, not in the claude.ai app. Your report will look different: another model, another day, and Claude designs the page itself.
-- The photo was a small web image enlarged 3 times. Claude noticed, and said so under "Photo limits".
+- The photo is a studio portrait cut down to the head, 664 x 798 pixels, not enlarged and not retouched by us.
 
 ## Read this before you trust the number
 
